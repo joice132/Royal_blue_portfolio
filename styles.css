@@ -1,0 +1,72 @@
+/* ===== Royal Blue Theme ===== */
+:root{
+  --bg:#0a0b14; --fg:#e9ecf7; --muted:#a6b0cf;
+  --accent:#6ea8fe; --card:#0f1220; --border:#1f2740;
+  --radius:12px; --space:1rem;
+  --font: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+:root.light{
+  --bg:#ffffff; --fg:#0c1220; --muted:#5c6a8f;
+  --accent:#3b82f6; --card:#f4f7ff; --border:#e0e6f7;
+}
+
+*{box-sizing:border-box} html,body{margin:0;padding:0}
+body{font-family:var(--font);background:var(--bg);color:var(--fg);line-height:1.6}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+
+.site-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;
+  gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);background:var(--bg)}
+.logo{font-weight:800;letter-spacing:.5px}
+.nav{display:flex;gap:1rem}
+.mode{border:1px solid var(--border);background:transparent;color:var(--fg);padding:.45rem .6rem;border-radius:8px}
+
+.hero{display:grid;gap:2rem;align-items:center;grid-template-columns:1.2fr 1fr;padding:3rem 1.25rem}
+.hero h1{margin:0;font-size:clamp(2rem,4vw,3rem)} .accent{color:var(--accent)} .cta{display:flex;gap:.75rem;margin-top:1rem}
+.hero-media img{width:100%;max-width:320px;border-radius:50%;border:2px solid var(--border);display:block;margin:0 auto;aspect-ratio:1/1;object-fit:cover}
+
+.section{padding:2rem 1.25rem;max-width:1000px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1rem;margin:1rem 0}
+.contact-list{list-style:none;padding:0;display:grid;gap:.4rem}
+.site-footer{padding:1.25rem;text-align:center;border-top:1px solid var(--border);color:var(--muted)}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;margin-top:.75rem}
+.gallery img{width:100%;height:auto;border-radius:8px;border:1px solid var(--border);transition:transform .3s ease}
+.gallery img:hover{transform:scale(1.03)}
+
+/* Lightbox */
+.lb-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center}
+.lb-overlay.open{display:flex}
+.lb-frame{position:relative;max-width:90vw;max-height:86vh;display:flex;flex-direction:column;gap:.5rem;align-items:center}
+.lb-img{max-width:90vw;max-height:76vh;object-fit:contain;border-radius:10px;border:1px solid var(--border,#333);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.lb-caption{color:#ddd;font-size:.95rem;text-align:center;max-width:80vw}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  color:#fff;padding:.6rem .8rem;border-radius:10px;cursor:pointer;user-select:none;backdrop-filter: blur(4px)}
+.lb-prev{left:-3rem} .lb-next{right:-3rem}
+.lb-close{position:absolute;top:-2.8rem;right:-.25rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  color:#fff;padding:.45rem .65rem;border-radius:10px;cursor:pointer}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .lb-prev{left:.5rem} .lb-next{right:.5rem}
+  .lb-close{top:.5rem; right:.5rem}
+}
+
+
+/* ===== Contact form ===== */
+.contact-form{margin-top:1rem;display:grid;gap:.8rem}
+.contact-form label{display:grid;gap:.35rem;font-weight:600}
+.contact-form input,.contact-form textarea{
+  background:var(--card); color:var(--fg);
+  border:1px solid var(--border); border-radius:8px;
+  padding:.6rem .7rem; font:inherit;
+}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:720px){.grid2{grid-template-columns:1fr}}
+
+/* ===== Carousel ===== */
+.carousel{position:relative;display:flex;align-items:center;gap:.5rem;margin:.75rem 0 1rem}
+.car-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;padding:.45rem .65rem;border-radius:10px;cursor:pointer}
+.car-track{overflow-x:auto;scroll-snap-type:x mandatory;display:flex;gap:.5rem;padding-bottom:.25rem}
+.car-track img{height:220px;flex:0 0 auto;scroll-snap-align:center;border-radius:8px;border:1px solid var(--border)}
+.car-track::-webkit-scrollbar{height:8px}
+.car-track::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px}

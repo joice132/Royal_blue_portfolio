@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume · Joice Magdalene</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .resume{max-width:900px;margin:0 auto;padding:2rem 1.25rem}
+    .resume h1{margin:0 0 .5rem 0}
+    .resume .meta{color:var(--muted);margin-bottom:1rem}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .print-actions{margin-bottom:1rem}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+    @media print{
+      @page { size: A4; margin: 14mm; }
+      body{ background:#ffffff !important; color:#000 !important; }
+      .site-header,.site-footer,.mode,.print-actions{ display:none !important; }
+      a{ color:#000; text-decoration:none; }
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="./">JM</a>
+  <nav class="nav">
+    <a href="./#about">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html" class="active">Resume</a>
+    <a href="./#contact">Contact</a>
+  </nav>
+  <button class="mode" aria-label="Toggle dark/light" onclick="toggleMode()">◐</button>
+</header>
+
+<main class="resume">
+  <div class="print-actions" aria-hidden="true">
+    <button class="btn" onclick="window.print()">Download PDF</button>
+  </div>
+
+  <h1>Joice Magdalene</h1>
+  <div class="meta">Singapore · +65 8891 4187 · <a href="mailto:joicemmagdalene@gmail.com">joicemmagdalene@gmail.com</a> · <a href="https://linkedin.com/in/joice-m-301569257" target="_blank" rel="noreferrer">LinkedIn</a></div>
+
+  <h2>Professional Summary</h2>
+  <p>Service-oriented professional across healthcare operations, hospitality, events, and data/UX. Skilled in coordinating workflows, supporting patients/guests, and collaborating with stakeholders.</p>
+
+  <h2>Core Skills</h2>
+  <div class="grid">
+    <ul>
+      <li>Clinic Operations · Insurance & Scheduling · Telehealth</li>
+      <li>Guest Experience · Front Desk · Escalations · Reviews</li>
+    </ul>
+    <ul>
+      <li>Event Production · Vendor & Budget Management</li>
+      <li>Data Analysis (Excel, Sheets, SPSS) · Survey Design</li>
+    </ul>
+  </div>
+
+  <h2>Experience</h2>
+  <h3>Clinic Assistant / Operations — Family Health Medical Centre (2019–2023)</h3>
+  <ul>
+    <li>Managed daily clinic ops, staff scheduling, and insurance claims.</li>
+    <li>Streamlined triage/queueing; reduced average patient wait times.</li>
+  </ul>
+
+  <h3>Marketing & Events Assistant — NPE Print Communications (2015–2016)</h3>
+  <ul>
+    <li>Researched 100+ cafés; built outreach pipeline; supported trade show booth.</li>
+    <li>Created surveys; analysed results; informed website/content improvements.</li>
+  </ul>
+
+  <h3>Production Manager — Manifest & Gracehaven (2014)</h3>
+  <ul>
+    <li>Coordinated set/sound/light vendors; ran rehearsals and backstage flow.</li>
+    <li>Managed budgets/timelines; ensured show-ready execution.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <p>B.A. Psychology & Web Communication — Murdoch University (Aug 2024)</p>
+
+  <h2>Certifications</h2>
+  <p>Google: Data Analytics · UX Design · Business Analysis · Digital Marketing</p>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Joice Magdalene</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

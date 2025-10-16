@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects · Joice Magdalene</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="./">JM</a>
+  <nav class="nav">
+    <a href="./#about">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="resume.html">Resume</a>
+    <a href="./#contact">Contact</a>
+  </nav>
+  <button class="mode" aria-label="Toggle dark/light" onclick="toggleMode()">◐</button>
+</header>
+
+<main class="section">
+  <h1>Selected Projects</h1>
+
+  <article class="card">
+    <h3>Market Research & Trade Show — NPE Print Communications (2015–2016)</h3>
+    <p>Conducted market analysis for 100+ cafés and assisted with NPE’s trade show booth to promote sustainable packaging solutions. Supported outreach, survey collection, and product display setup.</p>
+    
+    <div class="carousel" aria-label="NPE Trade Show photos">
+      <button class="car-btn car-prev" aria-label="Previous">‹</button>
+      <div class="car-track">
+        <img loading="lazy" src="assets/npe-booth.jpg" alt="NPE Trade Show Booth Front View">
+        <img loading="lazy" src="assets/npe-booth-design.jpg" alt="NPE Booth Design Showcase">
+        <img loading="lazy" src="assets/npe-full-display.jpg" alt="Full Product Display at NPE Booth">
+        <img loading="lazy" src="assets/npe-sideview.jpg" alt="Side View of NPE Booth Setup">
+        <img loading="lazy" src="assets/npe-chicken.jpg" alt="Food Packaging Display at NPE Booth">
+      </div>
+      <button class="car-btn car-next" aria-label="Next">›</button>
+    </div>
+
+    <div class="gallery">
+      <img src="assets/npe-booth.jpg" alt="NPE Trade Show Booth Front View">
+      <img src="assets/npe-booth-design.jpg" alt="NPE Booth Design Showcase">
+      <img src="assets/npe-full-display.jpg" alt="Full Product Display at NPE Booth">
+      <img src="assets/npe-sideview.jpg" alt="Side View of NPE Booth Setup">
+      <img src="assets/npe-chicken.jpg" alt="Food Packaging Display at NPE Booth">
+    </div>
+  </article>
+
+  <article class="card">
+    <h3>Clinic Operations Improvement (2019–2023)</h3>
+    <p>Streamlined appointment, triage, and claims workflows at Family Health Medical Centre; improved wait times and patient experience.</p>
+  </article>
+
+  <article class="card">
+    <h3>Production Management — Manifest & Gracehaven (2014)</h3>
+    <p>Managed logistics, vendors, budgets, and backstage operations to deliver smooth rehearsals and showtime execution.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Joice Magdalene</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
